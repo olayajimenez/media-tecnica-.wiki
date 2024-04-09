@@ -1,6 +1,6 @@
 
 
-![image]tps://github.com/olayajimenez/media-tecnica-/assets/166139444/dce49dc3-aea8-4288-9421-7367fa63a52b)(https://github.com/olayajimenez/media-tecnica-/assets/166139444/dce49dc3-aea8-4288-9421-7367fa63a52b)
+![image]tps://github.com/olayajimenez/media-tecnica-/assets/166139444/dce49dc3-aea8-4288-9421-7367fa63a52b)
 
 
 
@@ -16,7 +16,9 @@ Ejercicios suma de dos numeros
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/211d1ce8-4959-45c4-a197-8ec84bab1441)
 
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/fb1336cf-6e18-42c0-abe0-41d186ed44d0)
-![image]tps://github.com/olayajimenez/media-tecnica-/assets/166139444/dce49dc3-aea8-4288-9421-7367fa63a52b)(https://github.com/olayajimenez/media-tecnica-/assets/166139444/dce49dc3-aea8-4288-9421-7367fa63a52b)
+
+![image]tps://github.com/olayajimenez/media-tecnica-/assets/166139444/dce49dc3-aea8-4288-9421-7367fa63a52b)
+
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/94474b3e-864b-405c-a81e-5144767cc7ed)
 
 
