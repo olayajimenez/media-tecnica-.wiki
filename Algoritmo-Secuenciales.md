@@ -13,6 +13,7 @@ Es aquella en la que una acción (instrucción) sigue a la otra en el orden en e
 
 Ejercicios suma de dos numeros
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/211d1ce8-4959-45c4-a197-8ec84bab1441)
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/94474b3e-864b-405c-a81e-5144767cc7ed)
 
 
 
