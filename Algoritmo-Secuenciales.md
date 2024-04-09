@@ -1,12 +1,4 @@
 
-
-![image]tps://github.com/olayajimenez/media-tecnica-/assets/166139444/dce49dc3-aea8-4288-9421-7367fa63a52b)
-
-
-
-
-
-
 ![algoritmo-min-e1523301106897](https://github.com/olayajimenez/media-tecnica-/assets/166139444/61c51d65-bbeb-489e-ba2f-6d2a976cea48)
 
 Es aquella en la que una acción (instrucción) sigue a la otra en el orden en el que están escritas. Su representación y el diagrama de flujo se muestra en la Figura 5.3. Los Algoritmos 5.1 y 5.2 son ejemplos de algoritmos secuenciales.
@@ -20,6 +12,9 @@ Ejercicios suma de dos numeros
 ![image]tps://github.com/olayajimenez/media-tecnica-/assets/166139444/dce49dc3-aea8-4288-9421-7367fa63a52b)
 
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/94474b3e-864b-405c-a81e-5144767cc7ed)
+
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/c752ffd6-e997-4f44-aa65-d8787a73bd50)
+
 
 
 
