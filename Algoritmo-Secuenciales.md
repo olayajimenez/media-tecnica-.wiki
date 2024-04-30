@@ -16,6 +16,7 @@ Ejercicios suma de dos numeros
 
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/5564b90f-06c1-40c9-b545-072a357f719b)
 
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/431906ac-eca4-4d05-abb2-7e884d308f2d)
 
 
 
