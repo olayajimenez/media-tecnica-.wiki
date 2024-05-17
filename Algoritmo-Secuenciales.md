@@ -20,5 +20,8 @@ Ejercicios suma de dos numeros
 
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/2841f58c-51de-4d78-b219-ac22016fedf2)
 
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/55cb4813-8c5a-403f-9cbe-80132cc9e462)
+
+
 
 
