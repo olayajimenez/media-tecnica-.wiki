@@ -24,6 +24,9 @@ Ejercicios suma de dos numeros
 
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/61c7cd80-a087-47c9-a0ed-841dc36e2f6c)
 
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/74eeb25b-5f12-4df1-9f3e-814c8647d8fc)
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/425061ef-211c-48c1-b34b-28749bc10ac9)
+
 
 
 
