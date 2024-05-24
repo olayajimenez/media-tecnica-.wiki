@@ -30,6 +30,10 @@ Ejercicios suma de dos numeros
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/c1dda9ec-6bd8-42dc-9547-855fda72b3d7)
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/c38a6182-d471-4fad-942b-ff1dd255790b)
 
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/5498132b-d5a7-4bb0-8d7e-99c4aa8988d9)
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/c5d1208b-fa7b-4bcc-8590-a2daad8dd972)
+
+
 
 
 
