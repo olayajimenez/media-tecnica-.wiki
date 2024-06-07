@@ -38,6 +38,7 @@ Ejercicios suma de dos numeros
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/a83ab9da-cc49-4d88-854d-e76a382d346c)
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/177fab0c-9fa9-47ab-a882-b9d13005268e)
 
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/666051f7-6c2f-4cf8-b34f-4e34d9a389f2)
 
 
 
