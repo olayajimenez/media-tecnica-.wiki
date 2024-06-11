@@ -41,5 +41,6 @@ Ejercicios suma de dos numeros
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/666051f7-6c2f-4cf8-b34f-4e34d9a389f2)
 
 ![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/55db7a98-2943-4767-8d01-8e7d5a578186)
+![image](https://github.com/olayajimenez/media-tecnica-/assets/166139444/a22a2689-65e0-42b5-a69a-12740c25958d)
 
 
